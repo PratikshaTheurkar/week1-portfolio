@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pratiksha Theurkar - Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav class="nav container">
+      <div class="logo">Pratiksha Theurkar</div>
+
+      <ul class="nav-links" id="nav-links" aria-label="Main navigation">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero container">
+      <div class="hero-content">
+        <h1>Hi, I'm <span class="name">Pratiksha Theurkar</span></h1>
+        <p class="subtitle">Full Stack Java Developer</p>
+        <a class="btn" href="#projects">View Projects</a>
+      </div>
+      <div class="year">© <span id="year"></span><br/>Pratiksha<br/>Theurkar</div>
+    </section>
+
+    <section id="about" class="about container">
+      <h2>About Me</h2>
+      <p>I'm a passionate Full Stack Java developer learning web development. I build small projects using Java, HTML, CSS and JavaScript. I enjoy solving problems and learning new technologies.</p>
+    </section>
+
+    <section id="projects" class="projects container">
+      <h2>Projects</h2>
+      <div class="project-grid">
+        <article class="project-card">
+          <img src="images/project1.jpg" alt="Project 1 screenshot" loading="lazy"/>
+          <h3>E-commerce Demo</h3>
+          <p>Simple e-commerce UI built with HTML, CSS and JS.</p>
+        </article>
+
+        <article class="project-card">
+          <img src="images/project2.jpg" alt="Project 2 screenshot" loading="lazy"/>
+          <h3>To-Do App</h3>
+          <p>Vanilla JS To-Do list with add/remove features.</p>
+        </article>
+
+        <article class="project-card">
+          <img src="images/project3.jpg" alt="Project 3 screenshot" loading="lazy"/>
+          <h3>Portfolio Template</h3>
+          <p>Responsive portfolio layout using CSS Grid & Flexbox.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact container">
+      <h2>Contact Me</h2>
+      <form id="contact-form" novalidate>
+        <label>
+          Name
+          <input type="text" name="name" required aria-required="true" />
+        </label>
+
+        <label>
+          Email
+          <input type="email" name="email" required aria-required="true" />
+        </label>
+
+        <label>
+          Message
+          <textarea name="message" required aria-required="true"></textarea>
+        </label>
+
+        <button type="submit" class="btn">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; <span id="year-footer"></span> Pratiksha Theurkar. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="navigation.js"></script>
+</body>
+</html>
